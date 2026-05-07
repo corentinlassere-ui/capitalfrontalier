@@ -1,0 +1,1341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ══ SEO TITLE & META ══════════════════════════════════════════════════ -->
+  <title>Simulateur CMU vs LAMal 2026 — Calcul exact pour frontaliers franco-suisses | Capital Frontalier</title>
+
+  <meta name="description"
+        content="Calculez gratuitement votre coût exact CMU ou LAMal en 2026 selon votre salaire, canton et situation familiale. Inclut la réforme 2028 (+65%). Outil gratuit pour frontaliers franco-suisses.">
+
+  <meta name="keywords"
+        content="simulateur CMU LAMal, CMU ou LAMal frontalier, calculer assurance maladie frontalier suisse, CMU LAMal 2026, frontalier Genève assurance maladie, droit option frontalier suisse, LAMal 2028 hausse, CMU frontalier calcul">
+
+  <meta name="author" content="Capital Frontalier">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.capitalfrontalier.fr/simulateur-cmu-lamal">
+
+  <!-- ══ OPEN GRAPH (partage réseaux sociaux) ════════════════════════════════ -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Simulateur CMU vs LAMal 2026 — Frontaliers Franco-Suisses">
+  <meta property="og:description" content="Calculez gratuitement votre coût exact en 30 secondes. CMU ou LAMal selon votre salaire, canton et situation familiale. Données officielles 2026.">
+  <meta property="og:url"         content="https://www.capitalfrontalier.fr/simulateur-cmu-lamal">
+  <meta property="og:site_name"   content="Capital Frontalier">
+  <meta property="og:locale"      content="fr_FR">
+
+  <!-- ══ TWITTER CARD ════════════════════════════════════════════════════════ -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="Simulateur CMU vs LAMal 2026 — Capital Frontalier">
+  <meta name="twitter:description" content="Votre calcul exact CMU vs LAMal en 30 secondes. Gratuit, données officielles 2026, réforme 2028 incluse.">
+
+  <!-- ══ SCHEMA.ORG STRUCTURED DATA ═════════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Simulateur CMU vs LAMal 2026",
+    "description": "Calculateur gratuit du coût CMU ou LAMal pour les frontaliers franco-suisses. Données officielles 2026, intègre la réforme 2028.",
+    "url": "https://www.capitalfrontalier.fr/simulateur-cmu-lamal",
+    "applicationCategory": "FinanceApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Capital Frontalier",
+      "url": "https://www.capitalfrontalier.fr"
+    },
+    "inLanguage": "fr-FR",
+    "keywords": "CMU, LAMal, frontalier, assurance maladie, Suisse, calcul, simulateur"
+  }
+  </script>
+
+  <!-- ══ FAQ SCHEMA (boost Google) ══════════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "CMU ou LAMal : quelle assurance choisir comme frontalier en Suisse ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Le choix dépend de votre salaire, canton de travail et situation familiale. Pour un célibataire gagnant plus de 58 000 CHF/an à Genève en 2026, la LAMal est généralement plus avantageuse. En dessous de ce seuil ou pour les familles avec enfants, la CMU est souvent moins chère. Ce seuil montera à 82 000 CHF/an après la réforme LAMal de 2028."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quel est le délai pour choisir entre CMU et LAMal ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vous avez 3 mois à compter de votre premier jour de travail en Suisse pour exercer votre droit d'option. Passé ce délai, vous êtes affilié automatiquement et irrévocablement à la LAMal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Peut-on changer de CMU à LAMal après avoir choisi ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Non, ce choix est irréversible. Il ne peut être modifié qu'en cas de chômage indemnisé en France, de déménagement hors de France, ou de passage à la retraite."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qu'est-ce que la réforme LAMal 2028 pour les frontaliers ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "À partir de janvier 2028, les frontaliers seront intégrés dans le mécanisme de compensation des risques LAMal. Les primes devraient augmenter d'environ 65%. Une prime de 278 CHF/mois à Genève pourrait passer à environ 459 CHF/mois."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+/* ══ VARIABLES ═══════════════════════════════════════════════════════════════ */
+:root {
+  --red:      #9B1D20;
+  --red-dark: #7A1518;
+  --gold:     #C8A96E;
+  --gold2:    #E8C88E;
+  --dark:     #09070A;
+  --dark2:    #110E14;
+  --dark3:    #1A161E;
+  --border:   #2A2330;
+  --text:     #EDE8F5;
+  --muted:    #9A8AAA;
+  --dim:      #4A3A5A;
+  --green:    #6AAA6A;
+  --blue:     #6A8ACA;
+  --cream:    #F8F5FF;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--dark);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ══ NAVBAR ══════════════════════════════════════════════════════════════════ */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 56px;
+  background: rgba(9,7,10,0.92);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+  display: flex;
+  align-items: center;
+  padding: 0 5%;
+  justify-content: space-between;
+  z-index: 100;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.nav-mark {
+  width: 30px; height: 30px;
+  background: var(--red);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garant', serif;
+  font-weight: 700;
+  font-size: 13px;
+  color: #fff;
+}
+
+.nav-brand {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 1px;
+}
+
+.nav-brand span { color: var(--gold); }
+
+.nav-cta {
+  background: var(--gold);
+  color: #000;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+.nav-cta:hover { opacity: 0.85; }
+
+/* ══ HERO ═════════════════════════════════════════════════════════════════════ */
+.hero {
+  min-height: 100vh;
+  padding: 80px 5% 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 40%, rgba(155,29,32,0.25) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 60%, rgba(200,169,110,0.08) 0%, transparent 55%),
+    linear-gradient(180deg, #09070A 0%, #110E14 100%);
+}
+
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(200,169,110,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(200,169,110,0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 10;
+  max-width: 780px;
+  text-align: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(155,29,32,0.2);
+  border: 1px solid rgba(155,29,32,0.4);
+  color: #E8A0A0;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.hero-badge .dot {
+  width: 6px; height: 6px;
+  background: var(--red);
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.8); }
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garant', serif;
+  font-size: clamp(32px, 6vw, 58px);
+  font-weight: 700;
+  line-height: 1.05;
+  margin-bottom: 8px;
+  color: var(--text);
+}
+
+.hero h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.hero-sub {
+  font-size: clamp(14px, 2vw, 18px);
+  color: var(--muted);
+  margin: 16px auto 32px;
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+.hero-stats {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.h-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.h-stat-val {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.h-stat-label {
+  font-size: 10px;
+  color: var(--dim);
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.hero-divider {
+  width: 1px; height: 32px;
+  background: var(--border);
+}
+
+.scroll-hint {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: var(--dim);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 16px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(6px); }
+}
+
+/* ══ SIMULATOR SECTION ═══════════════════════════════════════════════════════ */
+.sim-section {
+  padding: 80px 5%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sim-section h2 {
+  font-family: 'Cormorant Garant', serif;
+  font-size: clamp(24px, 4vw, 38px);
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 6px;
+}
+
+.sim-section h2 span { color: var(--gold); }
+
+.sim-section .sub {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.sim-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 768px) {
+  .sim-grid { grid-template-columns: 1fr; }
+  nav .nav-brand { display: none; }
+}
+
+/* INPUTS PANEL */
+.panel {
+  background: var(--dark2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.panel-title {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+/* Slider */
+.field { margin-bottom: 28px; }
+
+.field-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.field-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.field-val {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 24px;
+  color: var(--text);
+}
+
+.field-val span {
+  font-size: 13px;
+  color: var(--dim);
+  font-family: 'DM Sans', sans-serif;
+  margin-left: 4px;
+}
+
+input[type=range] {
+  width: 100%;
+  height: 2px;
+  appearance: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+input[type=range]::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px; height: 20px;
+  border-radius: 50%;
+  background: var(--gold);
+  border: 2px solid var(--dark);
+  box-shadow: 0 0 0 3px rgba(200,169,110,0.25);
+  cursor: pointer;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 10px;
+  color: var(--dim);
+}
+
+/* Canton grid */
+.canton-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.canton-btn {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--dim);
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  text-align: left;
+  transition: all 0.15s;
+  display: flex;
+  flex-direction: column;
+}
+
+.canton-btn span { font-size: 9px; color: var(--dim); margin-top: 1px; }
+.canton-btn:hover { border-color: var(--border); background: var(--dark3); color: var(--muted); }
+.canton-btn.active {
+  border-color: var(--gold);
+  background: rgba(200,169,110,0.08);
+  color: var(--gold);
+}
+.canton-btn.active span { color: rgba(200,169,110,0.6); }
+
+/* Toggle row */
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.toggle-row:last-child { border-bottom: none; }
+
+.toggle-label { font-size: 13px; color: var(--muted); }
+.toggle-sub   { font-size: 10px; color: var(--dim); margin-top: 2px; }
+
+.toggle {
+  width: 44px; height: 24px;
+  border-radius: 12px;
+  background: var(--border);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.toggle.on { background: var(--gold); }
+
+.toggle-knob {
+  width: 18px; height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  position: absolute;
+  top: 3px; left: 3px;
+  transition: left 0.2s;
+}
+
+.toggle.on .toggle-knob { left: 23px; }
+
+/* Counter */
+.counter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.counter-btns { display: flex; align-items: center; gap: 12px; }
+
+.counter-btn {
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-size: 16px;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s;
+}
+
+.counter-btn:hover { border-color: var(--gold); color: var(--gold); }
+.counter-val { font-family: 'Cormorant Garant', serif; font-size: 22px; color: var(--text); min-width: 20px; text-align: center; }
+
+/* Soins selector */
+.soins-list { display: flex; flex-direction: column; gap: 6px; margin-top: 8px; }
+
+.soins-btn {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--dim);
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  text-align: left;
+  transition: all 0.15s;
+}
+
+.soins-btn .soins-sub { font-size: 10px; display: block; margin-top: 2px; color: var(--dim); }
+.soins-btn.active { border-color: var(--gold); background: rgba(200,169,110,0.06); color: var(--text); }
+.soins-btn.active .soins-sub { color: var(--muted); }
+
+/* RESULTS PANEL */
+.result-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.winner-card {
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  border: 1px solid;
+  transition: all 0.4s;
+}
+
+.winner-card.cmu {
+  background: linear-gradient(135deg, #0A180A, #0D1A0D);
+  border-color: rgba(106,170,106,0.3);
+}
+
+.winner-card.lamal {
+  background: linear-gradient(135deg, #0A0F1A, #0D1018);
+  border-color: rgba(106,138,202,0.3);
+}
+
+.winner-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.cmu   .winner-label { color: var(--green); }
+.lamal .winner-label { color: var(--blue); }
+
+.winner-name {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 6px;
+  transition: all 0.3s;
+}
+
+.cmu   .winner-name { color: var(--green); }
+.lamal .winner-name { color: var(--blue); }
+
+.winner-text { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
+
+.saving-box {
+  background: rgba(0,0,0,0.3);
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.saving-label { font-size: 10px; color: var(--dim); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 4px; }
+.saving-val {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 36px;
+  color: var(--gold);
+  line-height: 1;
+}
+.saving-period { font-size: 11px; color: var(--dim); margin-top: 3px; }
+
+/* Bars */
+.bars-card {
+  background: var(--dark2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.bar-row { margin-bottom: 16px; }
+.bar-row:last-child { margin-bottom: 0; }
+
+.bar-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.bar-name { color: var(--muted); }
+.bar-val  { font-weight: 600; font-family: 'DM Mono', monospace; font-size: 12px; }
+.bar-val.green { color: var(--green); }
+.bar-val.blue  { color: var(--blue); }
+
+.bar-track {
+  height: 6px;
+  background: var(--dark3);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.6s cubic-bezier(.4,0,.2,1);
+}
+
+.bar-fill.green { background: var(--green); }
+.bar-fill.blue  { background: var(--blue); }
+
+/* Monthly boxes */
+.monthly-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.monthly-box {
+  background: var(--dark3);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.mb-label { font-size: 10px; color: var(--dim); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px; }
+.mb-val {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 22px;
+  line-height: 1;
+}
+
+.mb-val.green { color: var(--green); }
+.mb-val.blue  { color: var(--blue); }
+
+/* Info card */
+.info-card {
+  background: var(--dark2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.info-title { font-size: 10px; letter-spacing: 2px; color: var(--dim); text-transform: uppercase; margin-bottom: 12px; }
+
+.info-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  color: var(--muted);
+  align-items: flex-start;
+}
+
+.info-item:last-child { margin-bottom: 0; }
+
+.info-arrow { color: var(--gold); flex-shrink: 0; margin-top: 1px; }
+
+/* 2028 warning */
+.reform-card {
+  background: rgba(218,74,42,0.07);
+  border: 1px solid rgba(218,74,42,0.2);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.reform-title {
+  font-size: 11px;
+  color: #DA8A7A;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.reform-text {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.reform-highlight {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 22px;
+  color: #DA4A2A;
+  margin: 8px 0 4px;
+  line-height: 1;
+}
+
+/* ══ FAQ SECTION ═════════════════════════════════════════════════════════════ */
+.faq-section {
+  padding: 80px 5%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-section h2 {
+  font-family: 'Cormorant Garant', serif;
+  font-size: clamp(24px, 4vw, 36px);
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.faq-section h2 span { color: var(--gold); }
+.faq-intro { color: var(--muted); font-size: 15px; margin-bottom: 36px; }
+
+.faq-item {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 0;
+}
+
+.faq-q {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.faq-q .faq-icon {
+  color: var(--gold);
+  font-size: 18px;
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+
+.faq-a {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.7;
+  display: none;
+}
+
+.faq-item.open .faq-a   { display: block; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+
+/* ══ CTA SECTION ══════════════════════════════════════════════════════════════ */
+.cta-section {
+  padding: 80px 5%;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.cta-box {
+  background: var(--red);
+  border-radius: 16px;
+  padding: 48px 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta-box::before {
+  content: '';
+  position: absolute;
+  top: -50%; right: -20%;
+  width: 300px; height: 300px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.05);
+}
+
+.cta-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.cta-title {
+  font-family: 'Cormorant Garant', serif;
+  font-size: clamp(24px, 4vw, 36px);
+  color: #fff;
+  margin-bottom: 12px;
+  line-height: 1.1;
+}
+
+.cta-text { font-size: 14px; color: rgba(255,255,255,0.7); margin-bottom: 28px; line-height: 1.6; }
+
+.cta-form {
+  display: flex;
+  gap: 10px;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+.cta-input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.cta-input::placeholder { color: rgba(255,255,255,0.4); }
+
+.cta-btn {
+  background: var(--gold);
+  color: #000;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+
+.cta-btn:hover { opacity: 0.9; }
+
+.cta-note { font-size: 11px; color: rgba(255,255,255,0.4); margin-top: 12px; }
+
+/* ══ FOOTER ═══════════════════════════════════════════════════════════════════ */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-brand {
+  font-family: 'Cormorant Garant', serif;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.footer-brand span { color: var(--gold); }
+
+.footer-links { display: flex; gap: 20px; }
+.footer-links a { font-size: 12px; color: var(--dim); text-decoration: none; transition: color 0.2s; }
+.footer-links a:hover { color: var(--muted); }
+
+.footer-disclaimer {
+  width: 100%;
+  font-size: 10px;
+  color: var(--dim);
+  line-height: 1.6;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+</style>
+</head>
+<body>
+
+<!-- ══ NAVBAR ════════════════════════════════════════════════════════════════ -->
+<nav>
+  <a href="/" class="nav-logo">
+    <div class="nav-mark">CF</div>
+    <div class="nav-brand">Capital <span>Frontalier</span></div>
+  </a>
+  <a href="#guide" class="nav-cta">Guide gratuit →</a>
+</nav>
+
+<!-- ══ HERO ══════════════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="dot"></div>
+      Outil gratuit · Données officielles 2026
+    </div>
+    <h1>
+      CMU ou <em>LAMal</em> ?<br>
+      Votre calcul en 30 secondes
+    </h1>
+    <p class="hero-sub">
+      Le simulateur exact pour les frontaliers franco-suisses —
+      selon votre salaire, canton et situation familiale.
+      Inclut la réforme 2028.
+    </p>
+    <div class="hero-stats">
+      <div class="h-stat">
+        <div class="h-stat-val">200k+</div>
+        <div class="h-stat-label">Frontaliers<br>franco-suisses</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="h-stat">
+        <div class="h-stat-val">3 mois</div>
+        <div class="h-stat-label">Délai pour<br>choisir</div>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="h-stat">
+        <div class="h-stat-val">+65%</div>
+        <div class="h-stat-label">Hausse LAMal<br>prévue en 2028</div>
+      </div>
+    </div>
+    <a href="#simulateur" style="display:inline-block;background:var(--gold);color:#000;font-weight:700;font-size:14px;padding:14px 28px;border-radius:6px;text-decoration:none;letter-spacing:0.5px;transition:opacity 0.2s">
+      Calculer maintenant →
+    </a>
+  </div>
+  <div class="scroll-hint">
+    <span>↓</span>
+    <span>Simulateur</span>
+  </div>
+</section>
+
+<!-- ══ SIMULATOR ══════════════════════════════════════════════════════════════ -->
+<section class="sim-section" id="simulateur">
+  <h2>Simulateur <span>CMU vs LAMal</span> 2026</h2>
+  <p class="sub">Ajustez les paramètres à gauche — le résultat se met à jour en temps réel.</p>
+
+  <div class="sim-grid">
+
+    <!-- INPUTS -->
+    <div class="panel">
+      <div class="panel-title">Votre situation</div>
+
+      <!-- Salaire -->
+      <div class="field">
+        <div class="field-header">
+          <div class="field-label">Salaire brut annuel</div>
+          <div class="field-val" id="salaire-display">65 000<span>CHF/an</span></div>
+        </div>
+        <input type="range" id="salaire" min="30000" max="150000" step="1000" value="65000"
+               oninput="updateAll()">
+        <div class="range-labels"><span>30 000</span><span>150 000 CHF</span></div>
+      </div>
+
+      <!-- Canton -->
+      <div class="field">
+        <div class="field-label" style="margin-bottom:8px">Canton de travail</div>
+        <div class="canton-grid">
+          <button class="canton-btn active" data-canton="ge" data-prime="278" onclick="selectCanton(this)">
+            Genève<span>~278 CHF/mois</span>
+          </button>
+          <button class="canton-btn" data-canton="vd" data-prime="320" onclick="selectCanton(this)">
+            Vaud<span>~320 CHF/mois</span>
+          </button>
+          <button class="canton-btn" data-canton="ne" data-prime="295" onclick="selectCanton(this)">
+            Neuchâtel<span>~295 CHF/mois</span>
+          </button>
+          <button class="canton-btn" data-canton="ju" data-prime="437" onclick="selectCanton(this)">
+            Jura<span>~437 CHF/mois</span>
+          </button>
+          <button class="canton-btn" data-canton="vs" data-prime="350" onclick="selectCanton(this)">
+            Valais<span>~350 CHF/mois</span>
+          </button>
+          <button class="canton-btn" data-canton="bs" data-prime="410" onclick="selectCanton(this)">
+            Bâle-Ville<span>~410 CHF/mois</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Toggles -->
+      <div class="field">
+        <div class="field-label" style="margin-bottom:8px">Situation familiale</div>
+        <div class="toggle-row">
+          <div>
+            <div class="toggle-label">Conjoint sans emploi</div>
+            <div class="toggle-sub">À couvrir également</div>
+          </div>
+          <div class="toggle" id="toggle-conjoint" onclick="this.classList.toggle('on');updateAll()">
+            <div class="toggle-knob"></div>
+          </div>
+        </div>
+        <div class="counter-row">
+          <div>
+            <div class="toggle-label">Enfants à charge</div>
+            <div class="toggle-sub">Gratuits CMU · Payants LAMal</div>
+          </div>
+          <div class="counter-btns">
+            <button class="counter-btn" onclick="changeEnfants(-1)">−</button>
+            <div class="counter-val" id="enfants-val">0</div>
+            <button class="counter-btn" onclick="changeEnfants(1)">+</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soins -->
+      <div class="field" style="margin-bottom:0">
+        <div class="field-label" style="margin-bottom:8px">Où vous soignez-vous ?</div>
+        <div class="soins-list">
+          <button class="soins-btn active" data-soins="france" onclick="selectSoins(this)">
+            Principalement en France
+            <span class="soins-sub">CMU couvre bien vos soins courants</span>
+          </button>
+          <button class="soins-btn" data-soins="mixte" onclick="selectSoins(this)">
+            Les deux pays
+            <span class="soins-sub">Quelques consultations en Suisse</span>
+          </button>
+          <button class="soins-btn" data-soins="suisse" onclick="selectSoins(this)">
+            Principalement en Suisse
+            <span class="soins-sub">Reste à charge élevé avec la CMU</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESULTS -->
+    <div class="result-panel">
+
+      <!-- Winner -->
+      <div class="winner-card" id="winner-card">
+        <div class="winner-label" id="winner-label">Recommandation</div>
+        <div class="winner-name" id="winner-name">—</div>
+        <div class="winner-text">est plus avantageux pour vous</div>
+        <div class="saving-box">
+          <div class="saving-label">Économie annuelle estimée</div>
+          <div class="saving-val" id="saving-val">—</div>
+          <div class="saving-period" id="saving-period">—</div>
+        </div>
+      </div>
+
+      <!-- Bars -->
+      <div class="bars-card">
+        <div class="bar-row">
+          <div class="bar-header">
+            <div class="bar-name">🇫🇷 CMU</div>
+            <div class="bar-val green" id="cmu-annual">—</div>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill green" id="cmu-bar" style="width:50%"></div>
+          </div>
+        </div>
+        <div class="bar-row">
+          <div class="bar-header">
+            <div class="bar-name">🇨🇭 LAMal</div>
+            <div class="bar-val blue" id="lamal-annual">—</div>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill blue" id="lamal-bar" style="width:50%"></div>
+          </div>
+        </div>
+        <div class="monthly-grid">
+          <div class="monthly-box">
+            <div class="mb-label">CMU / mois</div>
+            <div class="mb-val green" id="cmu-monthly">—</div>
+          </div>
+          <div class="monthly-box">
+            <div class="mb-label">LAMal / mois</div>
+            <div class="mb-val blue" id="lamal-monthly">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info -->
+      <div class="info-card">
+        <div class="info-title">À retenir</div>
+        <div class="info-item">
+          <div class="info-arrow">→</div>
+          <div id="info-rfr">RFR estimé : calcul en cours</div>
+        </div>
+        <div class="info-item">
+          <div class="info-arrow">→</div>
+          <div>Délai de choix : <strong style="color:var(--text)">3 mois</strong> après votre 1er jour — irréversible</div>
+        </div>
+        <div class="info-item">
+          <div class="info-arrow">→</div>
+          <div>CMU calculée sur vos revenus <strong style="color:var(--text)">N-2</strong> (2024 pour 2026)</div>
+        </div>
+      </div>
+
+      <!-- 2028 reform -->
+      <div class="reform-card">
+        <div class="reform-title">⚠ Réforme LAMal · Janvier 2028</div>
+        <div class="reform-text">Hausse estimée +65% des primes frontalières.</div>
+        <div class="reform-highlight" id="lamal-2028">—</div>
+        <div class="reform-text" id="seuil-2028">Le seuil de bascule passera à ~82 000 CHF/an (Genève).</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ════════════════════════════════════════════════════════════════════ -->
+<section class="faq-section" id="faq">
+  <h2>Questions <span>fréquentes</span></h2>
+  <p class="faq-intro">Tout ce que vous devez savoir avant de faire votre choix.</p>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      CMU ou LAMal : comment choisir comme frontalier en Suisse ?
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">
+      Le choix dépend principalement de votre salaire, de votre situation familiale et du canton où vous travaillez. Pour un célibataire gagnant plus de 58 000 CHF/an à Genève en 2026, la LAMal est généralement plus avantageuse car sa prime fixe est inférieure à la cotisation CMU calculée sur vos revenus. En dessous de ce seuil ou pour les familles avec enfants (couverts gratuitement en CMU), la CMU est souvent moins chère. Utilisez le simulateur ci-dessus pour votre calcul exact.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      Quel est le délai pour choisir entre CMU et LAMal ?
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">
+      Vous disposez de 3 mois à compter de votre premier jour de travail en Suisse pour exercer votre droit d'option. Passé ce délai, vous êtes affilié automatiquement et irrévocablement à la LAMal, sans possibilité de retour à la CMU sauf cas exceptionnels (chômage indemnisé en France, déménagement, retraite).
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      Peut-on se soigner en France avec la LAMal ?
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">
+      Oui. Avec la LAMal, vous recevez un formulaire S1 à déposer une seule fois à votre CPAM française. Vous obtenez ensuite une carte Vitale française qui fonctionne normalement. Vous pouvez consulter un médecin en France, aller en pharmacie, voir un spécialiste — exactement comme un assuré français. La Sécurité sociale française rembourse et refacture ensuite à votre caisse suisse. C'est particulièrement avantageux pour les jeunes en bonne santé qui se soignent peu.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      Qu'est-ce que la réforme LAMal 2028 pour les frontaliers ?
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">
+      En juin 2024, le parlement fédéral suisse a voté l'intégration des frontaliers dans le mécanisme de compensation des risques LAMal, à partir de janvier 2028. Aujourd'hui, les frontaliers paient des primes moins élevées car ils sont statistiquement plus jeunes et en meilleure santé. Cette réforme vise à les faire contribuer à la solidarité entre caisses, entraînant une hausse estimée à +65% des primes. Une prime de 278 CHF/mois à Genève pourrait passer à environ 459 CHF/mois. Le seuil à partir duquel la LAMal est avantageuse passera de ~58 000 CHF à ~82 000 CHF/an.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      Les cotisations CMU sont-elles déductibles des impôts ?
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">
+      Oui. Si vous êtes affilié à la CMU, vos cotisations payées en 2025 sont déductibles de votre revenu global dans votre déclaration française 2026. Vous devez les renseigner en case 6DD du formulaire 2042. L'administration fiscale ne vous le rappellera pas automatiquement — c'est à vous de le faire, et c'est souvent plusieurs centaines d'euros oubliés chaque année.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">
+      La LAMal couvre-t-elle les accidents du travail ?
+      <span class="faq-icon">+</span>
+    </div>
+    <div class="faq-a">
+      Les accidents du travail et les accidents de trajet (sur le chemin pour se rendre au travail) sont couverts à 100% par la LAA — la Loi sur l'Assurance Accidents — qui est obligatoire pour tous les employeurs suisses. Cela s'applique que vous soyez en CMU ou en LAMal. La LAA est distincte de votre assurance maladie : c'est votre employeur qui cotise pour vous, pas vous directement.
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ════════════════════════════════════════════════════════════════════ -->
+<section class="cta-section" id="guide">
+  <div class="cta-box">
+    <div class="cta-eyebrow">Gratuit · Sans spam</div>
+    <div class="cta-title">Le Guide Complet du Frontalier Franco-Suisse</div>
+    <div class="cta-text">
+      10 erreurs qui coûtent cher + simulateur Excel + checklist des démarches.
+      Téléchargement immédiat.
+    </div>
+    <div class="cta-form">
+      <input type="email" class="cta-input" placeholder="Votre adresse email">
+      <button class="cta-btn" onclick="submitEmail()">Télécharger →</button>
+    </div>
+    <div class="cta-note">Désabonnement en 1 clic · Données 2026</div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-brand">Capital <span>Frontalier</span></div>
+  <div class="footer-links">
+    <a href="/simulateur-cmu-lamal">Simulateur</a>
+    <a href="https://www.youtube.com/@CapitalFrontalier" target="_blank">YouTube</a>
+    <a href="#guide">Guide gratuit</a>
+  </div>
+  <div class="footer-disclaimer">
+    Outil éducatif — Résultats indicatifs basés sur les données officielles 2026 (PASS 48 060€, taux CMU 8%, primes LAMal OFSP).
+    Les montants réels dépendent de votre déclaration URSSAF et des primes exactes de votre assureur.
+    Ce simulateur ne constitue pas un conseil financier ou fiscal personnalisé.
+    Consultez un spécialiste pour valider votre choix définitif.
+  </div>
+</footer>
+
+<!-- ══ JAVASCRIPT ══════════════════════════════════════════════════════════════ -->
+<script>
+const PASS      = 48060;
+const ABATTEMENT = PASS * 0.25;
+const CMU_RATE  = 0.08;
+const EUR_CHF   = 1.07;
+
+let cantonPrime = 278;
+let enfants     = 0;
+
+function fmt(n) {
+  return new Intl.NumberFormat('fr-FR', {style:'currency', currency:'EUR', maximumFractionDigits:0}).format(n);
+}
+
+function selectCanton(btn) {
+  document.querySelectorAll('.canton-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  cantonPrime = parseInt(btn.dataset.prime);
+  updateAll();
+}
+
+function selectSoins(btn) {
+  document.querySelectorAll('.soins-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  updateAll();
+}
+
+function changeEnfants(d) {
+  enfants = Math.max(0, Math.min(6, enfants + d));
+  document.getElementById('enfants-val').textContent = enfants;
+  updateAll();
+}
+
+function updateAll() {
+  const salaire  = parseInt(document.getElementById('salaire').value);
+  const rfr      = salaire / EUR_CHF;
+  const assiette = Math.max(0, rfr - ABATTEMENT);
+  let   cmuAn    = assiette * CMU_RATE;
+
+  // Soins
+  const soins = document.querySelector('.soins-btn.active').dataset.soins;
+  if (soins === 'suisse') cmuAn += 900;
+  if (soins === 'mixte')  cmuAn += 350;
+
+  // Conjoint
+  const conjoint = document.getElementById('toggle-conjoint').classList.contains('on');
+  const adults   = conjoint ? 2 : 1;
+  const primeEur = cantonPrime / EUR_CHF;
+  const lamalAn  = (primeEur * adults + enfants * (100 / EUR_CHF)) * 12;
+
+  const winner  = cmuAn <= lamalAn ? 'cmu' : 'lamal';
+  const saving  = Math.abs(cmuAn - lamalAn);
+  const maxVal  = Math.max(cmuAn, lamalAn) * 1.15;
+
+  // Slider display
+  document.getElementById('salaire-display').innerHTML =
+    salaire.toLocaleString('fr-FR') + '<span>CHF/an</span>';
+
+  // Slider gradient
+  const pct = ((salaire - 30000) / 120000 * 100).toFixed(1);
+  const sl  = document.getElementById('salaire');
+  sl.style.background = `linear-gradient(to right, var(--gold) ${pct}%, var(--border) ${pct}%)`;
+
+  // Winner card
+  const card = document.getElementById('winner-card');
+  card.className = 'winner-card ' + winner;
+  document.getElementById('winner-label').textContent =
+    winner === 'cmu' ? '🇫🇷 Recommandation 2026' : '🇨🇭 Recommandation 2026';
+  document.getElementById('winner-name').textContent =
+    winner === 'cmu' ? 'CMU' : 'LAMal';
+  document.getElementById('saving-val').textContent  = fmt(saving);
+  document.getElementById('saving-period').textContent = fmt(saving / 12) + '/mois';
+
+  // Annual
+  document.getElementById('cmu-annual').textContent   = fmt(cmuAn)  + '/an';
+  document.getElementById('lamal-annual').textContent = fmt(lamalAn) + '/an';
+  document.getElementById('cmu-monthly').textContent   = fmt(cmuAn / 12);
+  document.getElementById('lamal-monthly').textContent = fmt(lamalAn / 12);
+
+  // Bars
+  document.getElementById('cmu-bar').style.width   = (cmuAn / maxVal * 100).toFixed(1) + '%';
+  document.getElementById('lamal-bar').style.width = (lamalAn / maxVal * 100).toFixed(1) + '%';
+
+  // Info
+  document.getElementById('info-rfr').innerHTML =
+    'RFR estimé : <strong style="color:var(--text)">' + fmt(rfr) + '</strong>';
+
+  // 2028
+  const lamal2028An = lamalAn * 1.65;
+  document.getElementById('lamal-2028').textContent =
+    'LAMal 2028 estimée : ' + fmt(lamal2028An / 12) + '/mois';
+
+  const winner2028 = cmuAn <= lamal2028An ? 'CMU' : 'LAMal';
+  document.getElementById('seuil-2028').textContent =
+    'Avec la réforme, c\'est ' + winner2028 + ' qui devient avantageuse pour votre profil en 2028.';
+}
+
+function toggleFaq(el) {
+  el.closest('.faq-item').classList.toggle('open');
+}
+
+function submitEmail() {
+  const email = document.querySelector('.cta-input').value;
+  if (!email || !email.includes('@')) {
+    alert('Veuillez entrer une adresse email valide.');
+    return;
+  }
+  // Redirect to Systeme.io form — replace with your actual Systeme.io URL
+  window.location.href = 'https://[VOTRE-LIEN-SYSTEME-IO]/?email=' + encodeURIComponent(email);
+}
+
+// Init
+updateAll();
+</script>
+
+</body>
+</html>
